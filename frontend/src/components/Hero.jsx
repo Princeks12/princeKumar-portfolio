@@ -67,7 +67,7 @@ export default function Hero() {
             </div>
 
             <div className="card p-3 sm:p-4 text-center">
-              <b className="text-lg sm:text-xl text-white">3mo</b>
+              <b className="text-lg sm:text-xl text-white">6mo</b>
               <p className="text-[10px] sm:text-xs text-slate-400 mt-1">
                 Internship
               </p>
